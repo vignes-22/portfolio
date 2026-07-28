@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="portfollio_sty.css">
+    <style>
+        body{
+            color: #FCFAEE;
+            background-color: #292524;
+        }
+    </style>
+</head>
+<body>
+    <div id="prolis">
+        <h1>Projects List</h1>
+        <div id="pl"><h3><a href="#p1">LIFI Data Trnsmission</a></h3></div>
+        <div id="pl"><h3><a href="#p2">Home Automation</a></h3></div>
+        <div id="pl"><h3><a href="#p3">PF Detection & correction system</a></h3></div>
+    </div>
+    <h1 id="p1">LIFI Data Transmission</h1>
+    <div id="lifi">
+        <img style="height: 50%" src="https://www.electronicwings.com/storage/ProjectSection/Projects/14817/design-of-li-fi-light-fidelity-technology-based-underwater-data-transmission-system/detailed-description/IMG_202112337_114201379.png" alt="img">
+        <p>Li-Fi (Light Fidelity) is a wireless communication technology that transmits data using visible light instead of radio waves. In this project, an Arduino Uno is used to control an LED, which acts as the transmitter. The LED blinks at very high speed according to the input data, making the changes invisible to the human eye. A photodiode or LDR sensor receives these light signals and converts them into electrical signals. The Arduino at the receiver side processes the signals and displays the transmitted message on a 16×2 LCD or the Serial Monitor.
+
+This project demonstrates a secure and energy-efficient method of wireless communication. Since light cannot pass through walls, Li-Fi provides better security than Wi-Fi and is suitable for environments where radio frequency communication is restricted, such as hospitals, aircraft, and industrial plants.</p>
+    </div>
+    <h1 id="p2">Home Automation</h1>
+    <div id="hr">
+        <img style="height: 500px" src="ChatGPT Image Jul 24, 2026, 01_48_58 PM.png" alt="png">
+        <p>The Temperature-Based Fan Speed Controller is an automatic cooling system that adjusts the speed of a DC fan according to the surrounding temperature. The system uses a DHT11 temperature sensor to continuously measure the ambient temperature. An Arduino Nano reads the sensor data and controls the fan speed using PWM (Pulse Width Modulation) through a motor driver (L298N or transistor/MOSFET).
+As the temperature increases, the Arduino increases the PWM duty cycle, causing the fan to rotate faster. When the temperature decreases, the fan speed is reduced automatically, saving energy and reducing unnecessary noise. The current temperature and fan speed can also be displayed on an I2C 16×2 LCD for real-time monitoring.
+This project provides an efficient and low-cost solution for maintaining a comfortable environment in homes, offices, server rooms, and industrial equipment. It demonstrates the practical application of embedded systems, sensors, and PWM-based motor control for energy-efficient temperature regulation.</p>
+    </div>
+    <h1 id="p3">PF Detection & correction system</h1>
+    <div id="pf">
+        <img style="height: 500px" src="ChatGPT Image Jul 24, 2026, 01_58_20 PM.png" alt="png">
+        <p>The Power Factor Detector is an embedded system designed to measure the power factor of AC electrical loads in real time. The system uses a step-down transformer to safely sense the AC voltage and a current transformer (CT) to measure the load current. The voltage and current signals are passed through H11AA1 optocoupler-based Zero Crossing Detector (ZCD) circuits, which generate isolated digital pulses at each zero crossing of the AC waveforms.
+These pulses are received by the ESP32 microcontroller, which measures the time difference between the voltage and current zero crossings. From this time difference, the ESP32 calculates the phase angle and determines the power factor (PF = cos φ). The measured power factor can be displayed on an LCD, OLED display, or Serial Monitor and can also be transmitted wirelessly using the ESP32's built-in Wi-Fi or Bluetooth for remote monitoring.
+The project provides an accurate, safe, and low-cost solution for monitoring power factor in residential, commercial, and industrial electrical systems. It helps identify inefficient electrical loads, enabling users to improve energy efficiency and reduce power losses. The use of optocoupler-based isolation ensures electrical safety, while the ESP32 offers high processing speed, wireless connectivity, and future scalability for IoT-based energy monitoring applications.</p>
+    </div>
+</body>
+</html>
